@@ -1,0 +1,21 @@
+{
+  "name": "companywebsite-react",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "copy-assets": "powershell -ExecutionPolicy Bypass -File scripts\\copy-assets.ps1"
+  },
+  "dependencies": {
+    "motion": "^12.23.24",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.2.4"
+  }
+}
