@@ -1,73 +1,49 @@
-# Welcome to your Lovable project
+# PhemeSoft Web App
 
-## Project info
+Marketing site for PhemeSoft built with Vite + React + TypeScript, Tailwind CSS, and shadcn/ui components.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Tech Stack
 
-## How can I edit this code?
+- Vite 5 + React 18 + TypeScript
+- Tailwind CSS 3, tailwindcss-animate
+- shadcn/ui (Radix primitives)
+- React Router DOM 6
+- SWC React plugin for fast dev builds
 
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## Getting Started
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+git clone https://github.com/ArtistPrince/PhemeSoft.git
+cd PhemeSoft
+npm install
+npm run dev    # runs on port 8080 (will pick 8081 if 8080 is busy)
 ```
 
-**Edit a file directly in GitHub**
+## Building & Previewing
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```sh
+npm run build   # production build
+npm run preview # preview the production build locally
+```
 
-**Use GitHub Codespaces**
+## Project Structure
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- `src/main.tsx` – app entry
+- `src/App.tsx` – layout and router mounts
+- `src/pages/` – route-level pages
+- `src/components/` – shared UI (Header, Footer, NavLink, etc.)
+- `src/components/sections/` – homepage sections (Hero, Services, Industries, etc.)
+- `src/components/ui/` – shadcn/ui primitives
+- `src/hooks/` – custom hooks (mobile menu, toast)
+- `src/lib/utils.ts` – utility helpers
+- `public/` – static assets (including `logo.svg`)
 
-## What technologies are used for this project?
+## Styling & Fonts
 
-This project is built with:
+- Tailwind is configured in `tailwind.config.ts`.
+- Google Fonts: Playfair Display (headings) and Inter (body) are imported in `src/index.css`.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Notes
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- Node.js 18+ recommended.
+- `node_modules` is ignored via `.gitignore`; install deps locally before running scripts.
