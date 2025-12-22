@@ -12,11 +12,13 @@ export const Footer = () => {
           {/* Company Info */}
           <div className="space-y-6">
             <div className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-xl gradient-primary flex items-center justify-center">
-                <span className="text-primary-foreground font-heading font-bold text-xl">P</span>
-              </div>
+              <img 
+                src="/logo.svg" 
+                alt="Phemesoft Logo" 
+                className="w-10 h-10 object-contain"
+              />
               <div className="flex flex-col">
-                <span className="font-heading font-bold text-xl">Phemesoft</span>
+                <span className="font-heading font-bold text-xl">PHEMESOFT</span>
                 <span className="text-xs text-primary-foreground/70">Software That Matters</span>
               </div>
             </div>
@@ -108,7 +110,7 @@ export const Footer = () => {
       <div className="border-t border-primary-foreground/10">
         <div className="container-custom py-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-primary-foreground/60">
-            © {currentYear} Phemesoft. All rights reserved.
+            © {currentYear} PHEMESOFT. All rights reserved.
           </p>
           <div className="flex gap-6">
             <Link to="/privacy" className="text-sm text-primary-foreground/60 hover:text-primary-foreground transition-colors">

@@ -49,30 +49,23 @@ export const Header = () => {
       <div className="container-custom">
         <nav className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 group">
-            <div className="h-12 w-12 rounded-xl bg-white/85 border border-border/70 shadow-brand-md flex items-center justify-center overflow-hidden transition-transform duration-300 group-hover:scale-[1.03]">
-              <img
-                src="/logo.svg"
-                alt="Phemesoft logo"
-                className="h-10 w-10 object-contain"
-                loading="lazy"
-              />
-            </div>
-            <div className="flex flex-col leading-tight">
-              <span
-                className={cn(
-                  "font-heading font-bold text-xl tracking-tight transition-colors",
-                  isScrolled ? "text-foreground" : "text-primary-foreground"
-                )}
-              >
+          <Link to="/" className="flex items-center gap-2 group">
+            <img 
+              src="/logo.svg" 
+              alt="Phemesoft Logo" 
+              className="w-10 h-10 object-contain transition-transform group-hover:scale-110"
+            />
+            <div className="flex flex-col">
+              <span className={cn(
+                "font-heading font-bold text-xl transition-colors",
+                isScrolled ? "text-foreground" : "text-primary-foreground"
+              )}>
                 PHEMESOFT
               </span>
-              <span
-                className={cn(
-                  "text-xs font-medium transition-colors",
-                  isScrolled ? "text-muted-foreground" : "text-primary-foreground/80"
-                )}
-              >
+              <span className={cn(
+                "text-xs font-medium -mt-1 transition-colors",
+                isScrolled ? "text-muted-foreground" : "text-primary-foreground/70"
+              )}>
                 Software That Matters
               </span>
             </div>
