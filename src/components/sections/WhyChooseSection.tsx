@@ -1,14 +1,12 @@
-import { Link } from "react-router-dom";
-import { ArrowRight, Check, Shield, Zap, Target, Award, Users } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Check, Shield, Zap, Target, Award, Users } from "lucide-react";
 import { ScrollReveal } from "@/components/ScrollReveal";
 
 const benefits = [
-  { icon: Target, title: "Customized Training Plans", desc: "Tailored programs designed specifically for your organization's needs and goals." },
-  { icon: Zap, title: "Flexible Delivery", desc: "Online, offline, or hybrid learning options to suit your team's preferences." },
-  { icon: Award, title: "Measurable Outcomes", desc: "Clear metrics and analytics to track learning progress and ROI." },
-  { icon: Users, title: "Expert Facilitators", desc: "Industry professionals with real-world experience leading your training." },
-  { icon: Shield, title: "Scalable Solutions", desc: "Enterprise-grade platforms that grow with your organization." },
+  { icon: Target, title: "Customized Training Programs", desc: "Tailored learning solutions aligned with your business goals and skill requirements." },
+  { icon: Zap, title: "Flexible Learning Delivery", desc: "Online, offline, and hybrid training models designed for modern workforces." },
+  { icon: Award, title: "Measurable Learning Outcomes", desc: "Advanced analytics and reporting to track learner progress, performance, and ROI." },
+  { icon: Users, title: "Expert Facilitators", desc: "Training delivered by industry professionals with real-world expertise." },
+  { icon: Shield, title: "Scalable Enterprise Solutions", desc: "Secure, enterprise-grade learning platforms that grow with your organization." },
 ];
 
 export const WhyChooseSection = () => {
@@ -42,20 +40,20 @@ export const WhyChooseSection = () => {
           <div className="order-1 lg:order-2">
             <ScrollReveal>
               <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-6">
-                Why Choose Us
+                Why Choose Phemesoft
               </span>
             </ScrollReveal>
 
             <ScrollReveal delay={100}>
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-foreground mb-6">
-                Your Partner in 
-                <span className="gradient-text"> Excellence</span>
+                Your Partner in
+                <span className="gradient-text block sm:inline sm:ml-2">Workforce Excellence</span>
               </h2>
             </ScrollReveal>
 
             <ScrollReveal delay={200}>
               <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-                We don't just deliver training – we partner with you to create lasting transformation in your workforce capabilities.
+                We don’t just deliver training—we partner with organizations to create long-term workforce transformation through digital learning, skill-based training, and LMS solutions.
               </p>
             </ScrollReveal>
 
@@ -75,14 +73,6 @@ export const WhyChooseSection = () => {
               ))}
             </div>
 
-            <ScrollReveal delay={700}>
-              <Button variant="gradient" size="lg" asChild>
-                <Link to="/about">
-                  Learn More
-                  <ArrowRight className="w-4 h-4 ml-2" />
-                </Link>
-              </Button>
-            </ScrollReveal>
           </div>
         </div>
       </div>

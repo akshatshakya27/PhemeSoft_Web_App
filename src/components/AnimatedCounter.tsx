@@ -50,7 +50,7 @@ export const AnimatedCounter = ({ end, duration = 2000, suffix = "", prefix = ""
   }, [isVisible, end, duration]);
 
   return (
-    <span ref={ref} className="tabular-nums">
+    <span ref={ref} className="tabular-nums number-font">
       {prefix}{count.toLocaleString()}{suffix}
     </span>
   );

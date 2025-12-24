@@ -16,6 +16,7 @@ export default {
       fontFamily: {
         sans: ["Playfair Display", "Inter", "system-ui", "serif"],
         heading: ["Playfair Display", "Inter", "system-ui", "serif"],
+        "number": ["DM Sans", "system-ui", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",

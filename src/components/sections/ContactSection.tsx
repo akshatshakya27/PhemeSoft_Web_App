@@ -3,6 +3,7 @@ import { Mail, Phone, MapPin, Send, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { useToast } from "@/hooks/use-toast";
+import { Map } from "@/components/Map";
 
 export const ContactSection = () => {
   const { toast } = useToast();
@@ -12,14 +13,48 @@ export const ContactSection = () => {
     phone: "",
     message: "",
   });
+  const [isLoading, setIsLoading] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    toast({
-      title: "Message Sent!",
-      description: "We'll get back to you within 24 hours.",
-    });
-    setFormData({ name: "", email: "", phone: "", message: "" });
+    setIsLoading(true);
+
+    try {
+      const response = await fetch("https://formspree.io/f/xvgzpdzq", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          message: formData.message,
+        }),
+      });
+
+      if (response.ok) {
+        toast({
+          title: "Message Sent!",
+          description: "We'll get back to you within 24 hours.",
+        });
+        setFormData({ name: "", email: "", phone: "", message: "" });
+      } else {
+        toast({
+          title: "Error",
+          description: "Failed to send message. Please try again.",
+          variant: "destructive",
+        });
+      }
+    } catch (error) {
+      toast({
+        title: "Error",
+        description: "Failed to send message. Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   return (
@@ -79,6 +114,11 @@ export const ContactSection = () => {
                   </a>
                 ))}
               </div>
+
+              {/* Map Container */}
+              <div className="mt-10 h-64 rounded-2xl overflow-hidden border border-primary-foreground/20">
+                <Map />
+              </div>
             </div>
           </ScrollReveal>
 
@@ -133,8 +173,8 @@ export const ContactSection = () => {
                 />
               </div>
 
-              <Button type="submit" variant="gradient" size="xl" className="w-full">
-                Send Message
+              <Button type="submit" variant="gradient" size="xl" className="w-full" disabled={isLoading}>
+                {isLoading ? "Sending..." : "Send Message"}
                 <Send className="w-5 h-5 ml-2" />
               </Button>
             </form>

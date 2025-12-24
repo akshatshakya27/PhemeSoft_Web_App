@@ -36,15 +36,15 @@ export const HeroSection = () => {
 
           <ScrollReveal delay={200}>
             <p className="text-lg md:text-xl text-primary-foreground/80 mb-10 max-w-2xl mx-auto leading-relaxed">
-              Bridging academia and industry through skill-based learning, cutting-edge technology, and innovative solutions that prepare professionals for tomorrow's challenges.
+              Bridging academia and industry through skill-based learning and cutting-edge digital solutions that build future-ready professionals.
             </p>
           </ScrollReveal>
 
           <ScrollReveal delay={300}>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button variant="hero" size="xl" asChild>
-                <a href="#solutions">
-                  Explore Our Solutions
+                <a href="#industries">
+                  Explore Our Expertise
                   <ArrowRight className="w-5 h-5 ml-1" />
                 </a>
               </Button>
@@ -56,23 +56,6 @@ export const HeroSection = () => {
             </div>
           </ScrollReveal>
 
-          <ScrollReveal delay={400}>
-            <div className="mt-16 flex items-center justify-center gap-8 flex-wrap">
-              {["Trusted by 100+ Enterprises", "250+ Courseware", "80K+ Learning Objects"].map((item, i) => (
-                <div key={i} className="flex items-center gap-2 text-primary-foreground/60 text-sm">
-                  <div className="w-2 h-2 rounded-full bg-primary" />
-                  {item}
-                </div>
-              ))}
-            </div>
-          </ScrollReveal>
-        </div>
-      </div>
-
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce-subtle">
-        <div className="w-6 h-10 rounded-full border-2 border-primary-foreground/30 flex items-start justify-center p-2">
-          <div className="w-1 h-2 rounded-full bg-primary-foreground/50 animate-pulse" />
         </div>
       </div>
     </section>

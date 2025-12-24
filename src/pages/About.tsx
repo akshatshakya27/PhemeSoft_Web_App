@@ -42,7 +42,7 @@ const About = () => {
             </ScrollReveal>
             <ScrollReveal delay={200}>
               <p className="text-xl text-primary-foreground/80 max-w-3xl leading-relaxed">
-                We are a leading EdTech company dedicated to transforming workforce excellence through innovative learning solutions, bridging the gap between academia and industry.
+                Phemesoft is an EdTech solutions provider specializing in workforce development, curriculum design, and learning management systems, supporting academia, enterprises, and government initiatives across India.
               </p>
             </ScrollReveal>
           </div>

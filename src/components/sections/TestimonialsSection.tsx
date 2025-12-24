@@ -61,16 +61,14 @@ export const TestimonialsSection = () => {
 
         <ScrollReveal delay={200}>
           <div className="relative max-w-4xl mx-auto">
-            {/* Quote Icon */}
-            <div className="absolute -top-6 left-8 w-16 h-16 rounded-full gradient-primary flex items-center justify-center shadow-brand-lg">
-              <Quote className="w-8 h-8 text-primary-foreground" />
-            </div>
-
             {/* Testimonial Card */}
             <div className="relative p-8 md:p-12 rounded-3xl bg-grey-light border border-border overflow-hidden">
-              <div className="absolute top-0 right-0 w-64 h-64 gradient-primary opacity-5 rounded-full blur-3xl" />
+              {/* Quote Icon - positioned at top right inside card */}
+              <div className="absolute top-6 right-6 w-16 h-16 rounded-full gradient-primary flex items-center justify-center shadow-brand-lg">
+                <Quote className="w-8 h-8 text-primary-foreground" />
+              </div>
               
-              <div className="relative">
+              <div className="relative pr-20">
                 <blockquote className="text-xl md:text-2xl text-foreground font-medium leading-relaxed mb-8">
                   "{testimonials[activeIndex].quote}"
                 </blockquote>

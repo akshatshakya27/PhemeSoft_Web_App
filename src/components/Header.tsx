@@ -8,7 +8,6 @@ const navLinks = [
   { href: "#hero", label: "Home" },
   { href: "#about", label: "About" },
   { href: "#services", label: "Services" },
-  { href: "#solutions", label: "Solutions" },
   { href: "#industries", label: "Industries" },
   { href: "#testimonials", label: "Testimonials" },
   { href: "#contact", label: "Contact" },
@@ -78,7 +77,7 @@ export const Header = () => {
                 key={link.href}
                 onClick={() => handleNavClick(link.href)}
                 className={cn(
-                  "font-medium text-sm transition-colors hover:text-primary relative group",
+                  "font-bold text-sm transition-colors hover:text-primary relative group",
                   isScrolled ? "text-foreground" : "text-primary-foreground"
                 )}
               >
@@ -120,7 +119,7 @@ export const Header = () => {
                 <button
                   key={link.href}
                   onClick={() => handleNavClick(link.href)}
-                  className="text-foreground font-medium text-base py-2 hover:text-primary transition-colors text-left"
+                  className="text-foreground font-bold text-base py-2 hover:text-primary transition-colors text-left"
                 >
                   {link.label}
                 </button>

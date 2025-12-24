@@ -40,10 +40,10 @@ export const StatsSection = () => {
                 <div className="w-12 h-12 mx-auto mb-4 rounded-xl gradient-primary flex items-center justify-center group-hover:scale-110 transition-transform">
                   <stat.icon className="w-6 h-6 text-primary-foreground" />
                 </div>
-                <div className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-2">
+                <div className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-2 number-font">
                   <AnimatedCounter end={stat.value} suffix={stat.suffix} />
                 </div>
-                <p className="text-sm text-muted-foreground font-medium">{stat.label}</p>
+                <p className="text-sm text-foreground font-semibold">{stat.label}</p>
               </div>
             </ScrollReveal>
           ))}

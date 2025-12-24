@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowLeft, ArrowRight, GraduationCap, FileText, Users, MonitorPlay, Palette, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -7,69 +7,61 @@ import { ScrollReveal } from "@/components/ScrollReveal";
 
 const services = [
   {
-    icon: GraduationCap,
-    title: "Skill-Based Learning Programs",
-    description: "Comprehensive training programs designed to develop practical, industry-relevant skills that drive performance.",
+    image: "/wp-content/uploads/2022/Picture1.png",
+    title: "Learning Management System (LMS)",
+    description: "A secure, scalable, and state-of-the-art Learning Management System (LMS) designed for seamless learning delivery, tracking, and workforce training management across organizations.",
     features: [
-      "Customized learning paths aligned with job roles",
-      "Hands-on projects and real-world scenarios",
-      "Competency-based assessments",
-      "Industry-recognized certifications",
-      "Continuous progress tracking and reporting",
-    ],
-    benefits: "Improve employee performance by up to 40% with targeted skill development.",
-  },
-  {
-    icon: FileText,
-    title: "Curriculum Development",
-    description: "Expert curriculum design services that align academic content with industry requirements and organizational goals.",
-    features: [
-      "Industry needs analysis and gap assessment",
-      "Outcome-based curriculum design",
-      "Alignment with global standards",
-      "Regular curriculum updates and revisions",
-      "Faculty development support",
-    ],
-    benefits: "Bridge the academia-industry gap with relevant, updated curriculum content.",
-  },
-  {
-    icon: Users,
-    title: "Training & Workshops",
-    description: "Interactive workshops and training sessions delivered by industry experts with hands-on learning experiences.",
-    features: [
-      "Expert-led sessions by industry professionals",
-      "Interactive and engaging formats",
-      "Online, offline, and hybrid delivery options",
-      "Customizable workshop content",
-      "Post-training support and resources",
-    ],
-    benefits: "Accelerate learning with immersive, expert-guided training experiences.",
-  },
-  {
-    icon: MonitorPlay,
-    title: "Learning Management System",
-    description: "State-of-the-art LMS solutions for seamless learning delivery, tracking, and management across your organization.",
-    features: [
-      "Intuitive user interface and experience",
-      "Advanced analytics and reporting",
-      "Mobile-responsive learning",
-      "Integration with existing HR systems",
-      "Scalable for enterprises of any size",
+      "Intuitive user interface and learner experience",
+      "Advanced analytics and reporting dashboards",
+      "Mobile-responsive and device-agnostic learning",
+      "Integration with HR, ERP, and enterprise systems",
+      "Scalable LMS platform for organizations of all sizes",
     ],
     benefits: "Centralize and streamline all your learning initiatives with powerful technology.",
   },
   {
-    icon: Palette,
-    title: "Content Development",
-    description: "Engaging multimedia content including videos, simulations, and interactive modules that enhance learning retention.",
+    image: "/wp-content/uploads/2022/Picture2.png",
+    title: "Curriculum & Content Development",
+    description: "We offer end-to-end curriculum design and digital content development services that align academic learning with industry requirements and organizational goals. Our solutions enhance learner engagement, knowledge retention, and workforce readiness through outcome-driven design and multimedia-rich content.",
     features: [
-      "High-quality video production",
-      "Interactive simulations and scenarios",
-      "Gamified learning modules",
-      "Microlearning content",
-      "Multilingual content support",
+      "Industry needs analysis and skill gap assessment",
+      "Outcome-based, industry-aligned curriculum design",
+      "High-quality educational video production",
+      "Interactive simulations, scenarios, and virtual labs",
+      "Gamified and microlearning modules for flexible learning",
+      "Multilingual digital content development",
+      "Alignment with global education and skill standards",
+      "Regular curriculum updates and continuous improvement",
+      "Faculty development and enablement support",
     ],
-    benefits: "Boost engagement and retention with compelling, professionally designed content.",
+    benefits: "Bridge the academia-industry gap with relevant, updated curriculum content.",
+  },
+  {
+    image: "/wp-content/uploads/2022/Picture3.png",
+    title: "Skill-Based Learning Programs",
+    description: "We design skill-based learning and workforce training programs that develop practical, industry-relevant skills to improve job performance and employability.",
+    features: [
+      "Customized learning paths aligned with specific job roles and skill requirements",
+      "Hands-on projects and real-world scenarios for experiential learning",
+      "Competency-based assessments to measure skill proficiency",
+      "Industry-recognized certifications for career advancement",
+      "Continuous learner progress tracking and performance reporting",
+      "Corporate Reskilling & Upskilling",
+    ],
+    benefits: "Improve employee performance with targeted skill development programs.",
+  },
+  {
+    image: "/wp-content/uploads/2022/Picture4.png",
+    title: "Training & Workshops",
+    description: "We deliver expert-led training programs and interactive workshops that provide hands-on, practical learning experiences aligned with industry and workforce needs.",
+    features: [
+      "Expert-led sessions conducted by industry professionals",
+      "Interactive and engaging learning formats",
+      "Online, offline, and hybrid training delivery options",
+      "Customizable workshop content tailored to organizational goals",
+      "Post-training support, resources, and learning materials",
+    ],
+    benefits: "Accelerate learning with immersive, expert-guided training experiences.",
   },
 ];
 
@@ -109,12 +101,16 @@ const Services = () => {
                 <ScrollReveal key={service.title} delay={index * 100}>
                   <div className={`grid lg:grid-cols-2 gap-12 items-center ${index % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
                     <div className={index % 2 === 1 ? 'lg:order-2' : ''}>
-                      <div className="w-16 h-16 rounded-2xl gradient-primary flex items-center justify-center mb-6">
-                        <service.icon className="w-8 h-8 text-primary-foreground" />
+                      <div className="flex items-center gap-4 mb-6">
+                        <img 
+                          src={service.image} 
+                          alt={service.title}
+                          className="w-16 h-16 object-contain flex-shrink-0"
+                        />
+                        <h2 className="text-3xl font-heading font-bold text-foreground">
+                          {service.title}
+                        </h2>
                       </div>
-                      <h2 className="text-3xl font-heading font-bold text-foreground mb-4">
-                        {service.title}
-                      </h2>
                       <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
                         {service.description}
                       </p>
@@ -134,8 +130,12 @@ const Services = () => {
                     </div>
                     <div className={`relative ${index % 2 === 1 ? 'lg:order-1' : ''}`}>
                       <div className="absolute -inset-4 gradient-primary rounded-3xl opacity-10 blur-2xl" />
-                      <div className="relative aspect-[4/3] rounded-3xl gradient-primary shadow-brand-lg flex items-center justify-center">
-                        <service.icon className="w-24 h-24 text-primary-foreground/30" />
+                      <div className="relative aspect-[4/3] rounded-3xl gradient-primary shadow-brand-lg flex items-center justify-center p-8">
+                        <img 
+                          src={service.image} 
+                          alt={service.title}
+                          className="w-full h-full object-contain opacity-80"
+                        />
                       </div>
                     </div>
                   </div>

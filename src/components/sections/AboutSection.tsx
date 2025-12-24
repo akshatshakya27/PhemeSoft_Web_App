@@ -25,7 +25,7 @@ export const AboutSection = () => {
 
             <ScrollReveal delay={200}>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-                Phemesoft is a leading EdTech company dedicated to transforming workforce development through innovative learning solutions. We bridge the gap between academic knowledge and industry requirements, ensuring professionals are equipped with the skills that matter.
+                Empowering Future-Ready Learning. We deliver technology-driven learning platforms and training programs that translate academic knowledge into industry-relevant skills.
               </p>
             </ScrollReveal>
 

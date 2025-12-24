@@ -36,7 +36,7 @@ const industries = [
   },
   { 
     icon: Radio, 
-    name: "Telecom", 
+    name: "Telecommunications", 
     fullName: "Telecommunications",
     description: "Network management, 5G technologies, and customer service training for telecom professionals.",
     skills: ["Network Management", "5G Technologies", "Customer Service", "IoT"]
@@ -53,37 +53,37 @@ const industries = [
 const technologies = [
   { 
     icon: Brain, 
-    name: "AI & Machine Learning",
+    name: "Artificial Intelligence & Machine Learning",
     description: "From fundamentals to advanced applications in deep learning, NLP, and computer vision.",
     topics: ["Deep Learning", "NLP", "Computer Vision", "MLOps"]
   },
   { 
     icon: Database, 
-    name: "Data Science",
+    name: "Data Science & Analytics",
     description: "Comprehensive data analytics, visualization, and business intelligence training.",
     topics: ["Data Analytics", "Visualization", "Statistics", "Big Data"]
   },
   { 
     icon: Cloud, 
-    name: "Cloud Computing",
+    name: "Cloud Computing & DevOps",
     description: "Multi-cloud architecture, DevOps, and cloud-native application development.",
     topics: ["AWS", "Azure", "GCP", "DevOps"]
   },
   { 
     icon: Shield, 
-    name: "Cybersecurity",
+    name: "Cybersecurity & Information Security",
     description: "Security frameworks, ethical hacking, and compliance training for secure operations.",
     topics: ["Ethical Hacking", "Security Frameworks", "Compliance", "Incident Response"]
   },
   { 
     icon: Link2, 
-    name: "Blockchain",
+    name: "Blockchain & Distributed Ledger",
     description: "Distributed ledger technology, smart contracts, and cryptocurrency fundamentals.",
     topics: ["Smart Contracts", "DeFi", "NFTs", "Enterprise Blockchain"]
   },
   { 
     icon: Cpu, 
-    name: "IoT",
+    name: "Internet of Things (IoT)",
     description: "Connected devices, edge computing, and industrial IoT applications.",
     topics: ["Edge Computing", "Sensors", "Industrial IoT", "Smart Devices"]
   },
@@ -111,7 +111,7 @@ const Industries = () => {
             </ScrollReveal>
             <ScrollReveal delay={200}>
               <p className="text-xl text-primary-foreground/80 max-w-3xl leading-relaxed">
-                Deep expertise across diverse industries and cutting-edge technologies to deliver specialized solutions.
+                Delivering industry-specific learning and technology solutions across diverse sectors and emerging technologies.
               </p>
             </ScrollReveal>
           </div>
