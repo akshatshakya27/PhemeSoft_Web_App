@@ -65,22 +65,36 @@ export const AboutSection = () => {
               <div className="absolute -inset-4 gradient-primary rounded-3xl opacity-10 blur-2xl" />
               <div className="relative grid grid-cols-2 gap-4">
                 <div className="space-y-4">
-                  <div className="h-48 rounded-2xl gradient-primary shadow-brand-lg" />
-                  <div className="h-32 rounded-2xl bg-card border border-border shadow-brand-md flex items-center justify-center">
+                  <div className="group relative h-48 rounded-2xl overflow-hidden shadow-brand-lg">
+                    <img 
+                      src="/wp-content/uploads/2022/learning-laptop.jpg" 
+                      alt="Digital Learning"
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-primary/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-300" />
+                  </div>
+                  <div className="h-32 rounded-2xl bg-card border border-border shadow-brand-md flex items-center justify-center hover:shadow-brand-lg hover:-translate-y-1 transition-all duration-300">
                     <div className="text-center">
-                      <div className="text-3xl font-heading font-bold gradient-text">15+</div>
+                      <div className="text-3xl font-heading font-bold gradient-text number-font">15+</div>
                       <div className="text-sm text-muted-foreground">Years Experience</div>
                     </div>
                   </div>
                 </div>
                 <div className="space-y-4 mt-8">
-                  <div className="h-32 rounded-2xl bg-card border border-border shadow-brand-md flex items-center justify-center">
+                  <div className="h-32 rounded-2xl bg-card border border-border shadow-brand-md flex items-center justify-center hover:shadow-brand-lg hover:-translate-y-1 transition-all duration-300">
                     <div className="text-center">
                       <div className="text-3xl font-heading font-bold gradient-text">Global</div>
                       <div className="text-sm text-muted-foreground">Reach</div>
                     </div>
                   </div>
-                  <div className="h-48 rounded-2xl bg-violet shadow-brand-lg" />
+                  <div className="group relative h-48 rounded-2xl overflow-hidden shadow-brand-lg">
+                    <img 
+                      src="/wp-content/uploads/2022/learning-group.jpg" 
+                      alt="Collaborative Learning"
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-violet/60 via-violet/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity duration-300" />
+                  </div>
                 </div>
               </div>
             </div>
