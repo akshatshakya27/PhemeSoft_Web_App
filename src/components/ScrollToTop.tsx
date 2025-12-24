@@ -1,9 +1,10 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { useLocation } from "react-router-dom";
 
 // Scrolls to top on route changes and to hash anchors when present
 export const ScrollToTop = () => {
   const { pathname, hash } = useLocation();
+  const prevPathnameRef = useRef<string | null>(null);
 
   useEffect(() => {
     if (hash) {
@@ -22,8 +23,12 @@ export const ScrollToTop = () => {
       return () => clearTimeout(t);
     }
 
-    // Default: reset to top on route change
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior });
+    // Only scroll to top if this is a navigation (not initial load/refresh)
+    if (prevPathnameRef.current !== null && prevPathnameRef.current !== pathname) {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior });
+    }
+    
+    prevPathnameRef.current = pathname;
   }, [pathname, hash]);
 
   return null;
