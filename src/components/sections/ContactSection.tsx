@@ -124,7 +124,7 @@ export const ContactSection = () => {
 
           {/* Contact Form */}
           <ScrollReveal delay={200} className="lg:col-span-3">
-            <form onSubmit={handleSubmit} className="p-8 md:p-10 rounded-3xl bg-background shadow-brand-lg">
+            <form onSubmit={handleSubmit} className="p-8 md:p-10 pb-14 md:pb-20 rounded-3xl bg-background shadow-brand-lg">
               <div className="grid sm:grid-cols-2 gap-6 mb-6">
                 <div>
                   <label className="block text-sm font-medium text-foreground mb-2">Full Name</label>

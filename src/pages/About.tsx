@@ -6,18 +6,44 @@ import { Footer } from "@/components/Footer";
 import { ScrollReveal } from "@/components/ScrollReveal";
 
 const values = [
-  { icon: Heart, title: "Passion for Learning", desc: "We believe in the transformative power of education and continuous learning." },
-  { icon: Globe, title: "Global Impact", desc: "Creating solutions that reach learners across borders and boundaries." },
-  { icon: Award, title: "Excellence", desc: "Striving for the highest standards in everything we deliver." },
-  { icon: Users, title: "Collaboration", desc: "Building strong partnerships with clients, academia, and industry." },
+  {
+    icon: Lightbulb,
+    title: "Learner-Centric Innovation",
+    desc: "Designing engaging, outcome-driven digital learning solutions focused on real skill adoption.",
+  },
+  {
+    icon: Award,
+    title: "Industry Relevance",
+    desc: "Delivering industry-aligned training and workforce-ready skills that matter in today’s job market.",
+  },
+  {
+    icon: Heart,
+    title: "Integrity & Transparency",
+    desc: "Fostering trusted partnerships through ethical practices and accountability.",
+  },
+  {
+    icon: BookOpen,
+    title: "Continuous Learning",
+    desc: "Driving growth through continuous learning, innovation, and improvement.",
+  },
+  {
+    icon: Globe,
+    title: "Global Impact",
+    desc: "Creating scalable workforce development solutions that drive measurable impact across India.",
+  },
+  {
+    icon: Users,
+    title: "Collaboration",
+    desc: "Strengthening outcomes through academia–industry collaboration and long-term partnerships.",
+  },
 ];
 
 const milestones = [
-  { year: "2008", title: "Founded", desc: "Phemesoft established with a vision to transform workforce learning" },
-  { year: "2012", title: "First LMS Launch", desc: "Knowbots platform launched with 10+ enterprise clients" },
-  { year: "2016", title: "Government Partnership", desc: "Strategic collaboration with Skill India mission" },
-  { year: "2020", title: "100K Learners", desc: "Milestone of impacting 100,000+ learners globally" },
-  { year: "2024", title: "AI Integration", desc: "Advanced AI capabilities integrated across all platforms" },
+  { year: "2013", title: "Founded", desc: "Phemesoft was established to transform workforce learning in India through skill-based and digital education solutions." },
+  { year: "2018", title: "First LMS Launch", desc: "Launched Knowbots LMS, enabling scalable enterprise learning for 10+ organizations across India." },
+  { year: "2019", title: "Government Partnership", desc: "Partnered with the Skill India Mission to support national skill development through digital learning platforms." },
+  { year: "2020", title: "100K+ Learners Impacted", desc: "Reached a milestone of 100,000+ learners, delivering online education and corporate training programs globally." },
+  { year: "2024", title: "AI Integration", desc: "Integrated AI-powered learning capabilities across platforms to enable personalized, data-driven training." },
 ];
 
 const About = () => {
@@ -42,7 +68,7 @@ const About = () => {
             </ScrollReveal>
             <ScrollReveal delay={200}>
               <p className="text-xl text-primary-foreground/80 max-w-3xl leading-relaxed">
-                Phemesoft is an EdTech solutions provider specializing in workforce development, curriculum design, and learning management systems, supporting academia, enterprises, and government initiatives across India.
+                Phemesoft is an <b>EdTech solutions provider</b> specializing in <b>workforce development, curriculum design, and learning management systems,</b> supporting academia, enterprises, and government initiatives across India.
               </p>
             </ScrollReveal>
           </div>
@@ -83,33 +109,55 @@ const About = () => {
                   From Vision to Impact
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                  Over 15 years of transforming how organizations develop their workforce
+                  15+ years. Skill-driven learning. Workforce impact across India.
                 </p>
               </div>
             </ScrollReveal>
 
             <div className="relative">
               {/* Timeline Line */}
-              <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-border" />
+              <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-px md:w-0.5 bg-border" />
               
               <div className="space-y-12">
                 {milestones.map((milestone, index) => (
                   <ScrollReveal key={milestone.year} delay={index * 100}>
-                    <div className={`flex items-center gap-8 ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
-                      <div className={`flex-1 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}>
+                    <div className={`relative md:flex items-center gap-8 pl-10 ${index % 2 === 0 ?
+                       'md:flex-row md:pr-20' : 'md:flex-row-reverse md:pl-12'}`}>
+                      {/* Mobile timeline dot */}
+                      <div className="absolute left-4 -translate-x-1/2 top-1/2 -translate-y-1/2 w-3 h-3 rounded-full gradient-primary shadow-glow z-10 md:hidden" />
+                      <div className={`flex-1 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}> 
                         <div className="p-6 rounded-2xl bg-card border border-border shadow-brand-sm inline-block">
                           <div className="text-2xl font-heading font-bold gradient-text mb-2">{milestone.year}</div>
                           <h4 className="font-heading font-semibold text-foreground mb-1">{milestone.title}</h4>
                           <p className="text-sm text-muted-foreground">{milestone.desc}</p>
                         </div>
                       </div>
-                      <div className="hidden md:flex w-4 h-4 rounded-full gradient-primary shadow-glow z-10" />
+                      <div className="absolute hidden md:flex left-1/2 -translate-x-1/2 w-4 h-4 rounded-full gradient-primary shadow-glow z-10" />
                       <div className="flex-1" />
                     </div>
                   </ScrollReveal>
                 ))}
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* Our Expertise */}
+        <section className="section-padding bg-background">
+          <div className="container-custom">
+            <ScrollReveal>
+              <div className="max-w-4xl mx-auto p-8 md:p-12 rounded-3xl bg-gradient-to-br from-primary/95 to-accent/95 shadow-brand-lg">
+                <span className="inline-block px-4 py-1.5 rounded-full bg-primary-foreground/20 text-primary-foreground text-sm font-semibold mb-4">
+                  Our Expertise
+                </span>
+                <h2 className="text-3xl md:text-4xl font-heading font-bold text-primary-foreground mb-6">
+                  Our Expertise
+                </h2>
+                <p className="text-lg text-primary-foreground/90 leading-relaxed">
+                  With proven expertise in curriculum design, LMS implementation, digital content development, and corporate reskilling, we help learners and organizations move from theoretical knowledge to practical, outcome-driven learning.
+                </p>
+              </div>
+            </ScrollReveal>
           </div>
         </section>
 
@@ -127,7 +175,7 @@ const About = () => {
               </div>
             </ScrollReveal>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {values.map((value, index) => (
                 <ScrollReveal key={value.title} delay={index * 100}>
                   <div className="group text-center p-8 rounded-2xl bg-card border border-border hover:shadow-brand-lg transition-all duration-300 hover:-translate-y-2">
@@ -154,7 +202,7 @@ const About = () => {
                 Let's discuss how Phemesoft can help you achieve your training and development goals.
               </p>
               <Button variant="heroOutline" size="xl" asChild>
-                <Link to="/#contact">Contact Us Today</Link>
+                <Link to="/#contact">Connect With Us</Link>
               </Button>
             </ScrollReveal>
           </div>

@@ -113,13 +113,21 @@ export const Header = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden absolute top-full left-0 right-0 bg-background/98 backdrop-blur-md border-b border-border shadow-brand-lg animate-fade-in">
+          <div
+            className={cn(
+              "lg:hidden absolute top-full left-0 right-0 backdrop-blur-md border-b border-border shadow-brand-lg animate-fade-in",
+              isScrolled ? "bg-background/90" : "bg-background/98"
+            )}
+          >
             <div className="container-custom py-6 flex flex-col gap-4">
               {navLinks.map((link) => (
                 <button
                   key={link.href}
                   onClick={() => handleNavClick(link.href)}
-                  className="text-foreground font-bold text-base py-2 hover:text-primary transition-colors text-left"
+                  className={cn(
+                    "font-bold text-base py-2 transition-colors text-left",
+                    isScrolled ? "text-primary hover:text-primary" : "text-primary-foreground hover:text-primary"
+                  )}
                 >
                   {link.label}
                 </button>
