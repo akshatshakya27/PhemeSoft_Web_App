@@ -42,8 +42,8 @@ export const Footer = () => {
             <div className="flex flex-wrap gap-2 sm:gap-3 lg:gap-4">
               {[
                 { Icon: Linkedin, href: "https://www.linkedin.com/company/phemesoftware-pvt-ltd/" },
-                { Icon: Twitter, href: "#" },
-                { Icon: Facebook, href: "#" },
+                { Icon: Twitter, href: "https://x.com/" },
+                { Icon: Facebook, href: "https://www.facebook.com/" },
                 { Icon: Instagram, href: "https://www.instagram.com/phemesoft/?utm_source=ig_web_button_share_sheet" },
               ].map((item, i) => (
                 <a
