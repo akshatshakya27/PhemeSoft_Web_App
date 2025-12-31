@@ -53,18 +53,18 @@ export const Header = () => {
       )}
     >
       <div className="container-custom">
-        <nav className="flex items-center justify-center h-20 relative">
+        <nav className="flex items-center justify-between h-20 lg:justify-center relative">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-0 group absolute left-0">
+          <Link to="/" className="flex items-center gap-0 group lg:absolute lg:left-0">
             <img 
               src="/logo.svg" 
               alt="Phemesoft Logo Icon" 
-              className="w-10 h-10 object-contain transition-transform group-hover:scale-110"
+              className="w-10 h-14 object-contain transition-transform group-hover:scale-105"
             />
             <img 
               src="/wp-content/uploads/2022/Phemesoft-Text.png" 
               alt="Phemesoft Text Logo" 
-              className="h-9 object-contain transition-transform group-hover:scale-105"
+              className="h-9 object-contain transition-transform group-hover:scale-105 mt-1.5"
             />
           </Link>
 
@@ -86,7 +86,7 @@ export const Header = () => {
           </div>
 
           {/* CTA Button */}
-          <div className="hidden lg:flex items-center gap-4 absolute right-0">
+          <div className="hidden lg:flex items-center gap-4 lg:absolute lg:right-0">
             <Button
               variant={isScrolled ? "gradient" : "heroOutline"}
               size="lg"
@@ -98,7 +98,7 @@ export const Header = () => {
 
           {/* Mobile Menu Button */}
           <button
-            className="lg:hidden p-2"
+            className="lg:hidden p-2 pr-4"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? (

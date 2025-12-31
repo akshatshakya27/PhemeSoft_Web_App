@@ -25,16 +25,16 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
           {/* Column 1 - Company Info */}
           <div className="space-y-4 lg:space-y-6">
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-0">
               <img 
                 src="/logo.svg" 
                 alt="Phemesoft Logo Icon" 
-                className="w-7 h-7 sm:w-8 sm:h-8 lg:w-10 lg:h-10 object-contain flex-shrink-0"
+                className="w-10 h-14 sm:w-8 sm:h-8 lg:w-10 lg:h-14 object-contain flex-shrink-0"
               />
               <img 
                 src="/wp-content/uploads/2022/Phemesoft-Text.png" 
                 alt="Phemesoft Text Logo" 
-                className="h-6 sm:h-7 lg:h-9 object-contain flex-shrink-0"
+                className="h-6 sm:h-7 lg:h-9 object-contain flex-shrink-0 mt-1.5"
               />
             </div>
             <p className="text-primary-foreground/70 text-[11px] sm:text-xs lg:text-sm leading-relaxed">
