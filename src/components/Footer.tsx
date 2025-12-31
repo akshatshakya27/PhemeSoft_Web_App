@@ -28,13 +28,14 @@ export const Footer = () => {
             <div className="flex items-center gap-2">
               <img 
                 src="/logo.svg" 
-                alt="Phemesoft Logo" 
+                alt="Phemesoft Logo Icon" 
                 className="w-7 h-7 sm:w-8 sm:h-8 lg:w-10 lg:h-10 object-contain flex-shrink-0"
               />
-              <div className="flex flex-col min-w-0 flex-1">
-                <span className="font-heading font-bold text-sm sm:text-base lg:text-xl">PHEMESOFT</span>
-                <span className="text-[9px] sm:text-[10px] lg:text-xs text-primary-foreground/70">Software That Matters</span>
-              </div>
+              <img 
+                src="/wp-content/uploads/2022/Phemesoft-Text.png" 
+                alt="Phemesoft Text Logo" 
+                className="h-6 sm:h-7 lg:h-9 object-contain flex-shrink-0"
+              />
             </div>
             <p className="text-primary-foreground/70 text-[11px] sm:text-xs lg:text-sm leading-relaxed">
               Transforming workforce excellence through skill-based learning, technology innovation, and bridging academia with industry.

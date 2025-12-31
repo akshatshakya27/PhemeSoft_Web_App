@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Target, Eye, Lightbulb } from "lucide-react";
+import { ArrowRight, Target, Eye, Lightbulb, Award, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { AutoplayVideo } from "@/components/AutoplayVideo";
@@ -62,7 +62,7 @@ export const AboutSection = () => {
           {/* Video */}
           <ScrollReveal delay={200}>
             <div className="relative w-full h-full min-h-96 md:min-h-[500px] lg:min-h-[600px] flex items-center justify-center mt-8 md:mt-0">
-              <div className="w-full h-full flex items-center justify-center">
+              <div className="w-full h-full flex flex-col items-center justify-center">
                 <AutoplayVideo 
                   src="/wp-content/uploads/2022/video.mp4"
                 />

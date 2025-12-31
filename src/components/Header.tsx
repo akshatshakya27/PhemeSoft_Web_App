@@ -53,28 +53,19 @@ export const Header = () => {
       )}
     >
       <div className="container-custom">
-        <nav className="flex items-center justify-between h-20">
+        <nav className="flex items-center justify-center h-20 relative">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2 group">
+          <Link to="/" className="flex items-center gap-0 group absolute left-0">
             <img 
               src="/logo.svg" 
-              alt="Phemesoft Logo" 
+              alt="Phemesoft Logo Icon" 
               className="w-10 h-10 object-contain transition-transform group-hover:scale-110"
             />
-            <div className="flex flex-col">
-              <span className={cn(
-                "font-heading font-bold text-xl transition-colors",
-                isScrolled ? "text-foreground" : "text-primary-foreground"
-              )}>
-                PHEMESOFT
-              </span>
-              <span className={cn(
-                "text-xs font-medium -mt-1 transition-colors",
-                isScrolled ? "text-muted-foreground" : "text-primary-foreground/70"
-              )}>
-                Software That Matters
-              </span>
-            </div>
+            <img 
+              src="/wp-content/uploads/2022/Phemesoft-Text.png" 
+              alt="Phemesoft Text Logo" 
+              className="h-9 object-contain transition-transform group-hover:scale-105"
+            />
           </Link>
 
           {/* Desktop Navigation */}
@@ -95,7 +86,7 @@ export const Header = () => {
           </div>
 
           {/* CTA Button */}
-          <div className="hidden lg:flex items-center gap-4">
+          <div className="hidden lg:flex items-center gap-4 absolute right-0">
             <Button
               variant={isScrolled ? "gradient" : "heroOutline"}
               size="lg"
