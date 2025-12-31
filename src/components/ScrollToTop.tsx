@@ -5,30 +5,40 @@ import { useLocation } from "react-router-dom";
 export const ScrollToTop = () => {
   const { pathname, hash } = useLocation();
   const prevPathnameRef = useRef<string | null>(null);
+  const prevHashRef = useRef<string | null>(null);
 
   useEffect(() => {
-    if (hash) {
-      // Defer to ensure DOM for target exists
+    const isPathnameChange = prevPathnameRef.current !== null && prevPathnameRef.current !== pathname;
+    const isHashChange = hash !== prevHashRef.current;
+
+    // If there's a hash (whether pathname changed or not), scroll to the hash element
+    if (hash && isHashChange) {
       const id = hash.replace('#', '');
-      const el = document.getElementById(id);
-      if (el) {
-        el.scrollIntoView({ behavior: "smooth", block: "start" });
-        return;
-      }
-      // If not found immediately, try shortly after mount
-      const t = setTimeout(() => {
-        const elLater = document.getElementById(id);
-        elLater?.scrollIntoView({ behavior: "smooth", block: "start" });
-      }, 50);
-      return () => clearTimeout(t);
+      const timer = setTimeout(() => {
+        const el = document.getElementById(id);
+        if (el) {
+          // Use auto behavior for pathname changes, smooth for same-page hash changes
+          const behavior = isPathnameChange ? "auto" : "smooth";
+          el.scrollIntoView({ behavior: behavior as ScrollBehavior, block: "start" });
+        }
+      }, isPathnameChange ? 100 : 50);
+      prevPathnameRef.current = pathname;
+      prevHashRef.current = hash;
+      return () => clearTimeout(timer);
     }
 
-    // Only scroll to top if this is a navigation (not initial load/refresh)
-    if (prevPathnameRef.current !== null && prevPathnameRef.current !== pathname) {
-      window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior });
+    // If navigating to a different page without a hash, scroll to top
+    if (isPathnameChange && !hash) {
+      const timer = setTimeout(() => {
+        window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior });
+      }, 50);
+      prevPathnameRef.current = pathname;
+      prevHashRef.current = hash;
+      return () => clearTimeout(timer);
     }
-    
+
     prevPathnameRef.current = pathname;
+    prevHashRef.current = hash;
   }, [pathname, hash]);
 
   return null;

@@ -109,7 +109,7 @@ const About = () => {
                   From Vision to Impact
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                  15+ years. Skill-driven learning. Workforce impact across India.
+                  <span className="number-font font-bold text-foreground">15+ years</span> , Skill-driven learning. Workforce impact across India.
                 </p>
               </div>
             </ScrollReveal>
@@ -127,7 +127,7 @@ const About = () => {
                       <div className="absolute left-4 -translate-x-1/2 top-1/2 -translate-y-1/2 w-3 h-3 rounded-full gradient-primary shadow-glow z-10 md:hidden" />
                       <div className={`flex-1 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}> 
                         <div className="p-6 rounded-2xl bg-card border border-border shadow-brand-sm inline-block">
-                          <div className="text-2xl font-heading font-bold gradient-text mb-2">{milestone.year}</div>
+                          <div className="text-2xl font-heading font-bold gradient-text mb-2 number-font">{milestone.year}</div>
                           <h4 className="font-heading font-semibold text-foreground mb-1">{milestone.title}</h4>
                           <p className="text-sm text-muted-foreground">{milestone.desc}</p>
                         </div>

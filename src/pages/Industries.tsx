@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowLeft, ArrowRight, Building2, Stethoscope, Factory, ShoppingCart, Radio, Plane, Brain, Database, Cloud, Shield, Link2, Cpu } from "lucide-react";
+import { ArrowLeft, ArrowRight, Building2, Stethoscope, Factory, ShoppingCart, Radio, Plane, Brain, Database, Cloud, Shield, Link2, Cpu, Fuel, Smartphone, Gamepad2, MonitorSmartphone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -42,6 +42,13 @@ const industries = [
     skills: ["Network Management", "5G Technologies", "Customer Service", "IoT"]
   },
   { 
+    icon: Fuel, 
+    name: "Oil & Gas", 
+    fullName: "Oil & Gas & Energy",
+    description: "Safety compliance, operational efficiency, and energy management training for resource industries.",
+    skills: ["Safety Protocols", "Process Optimization", "Energy Management", "Compliance"]
+  },
+  { 
     icon: Plane, 
     name: "Aerospace & Defense", 
     fullName: "Aerospace & Defense",
@@ -58,16 +65,10 @@ const technologies = [
     topics: ["Deep Learning", "NLP", "Computer Vision", "MLOps"]
   },
   { 
-    icon: Database, 
-    name: "Data Science & Analytics",
-    description: "Comprehensive data analytics, visualization, and business intelligence training.",
-    topics: ["Data Analytics", "Visualization", "Statistics", "Big Data"]
-  },
-  { 
-    icon: Cloud, 
-    name: "Cloud Computing & DevOps",
-    description: "Multi-cloud architecture, DevOps, and cloud-native application development.",
-    topics: ["AWS", "Azure", "GCP", "DevOps"]
+    icon: MonitorSmartphone, 
+    name: "Mainframe Computing",
+    description: "Enterprise mainframe systems, legacy application maintenance, and modern mainframe architecture.",
+    topics: ["COBOL", "Systems Programming", "Enterprise Solutions", "Modernization"]
   },
   { 
     icon: Shield, 
@@ -76,16 +77,40 @@ const technologies = [
     topics: ["Ethical Hacking", "Security Frameworks", "Compliance", "Incident Response"]
   },
   { 
-    icon: Link2, 
-    name: "Blockchain & Distributed Ledger",
-    description: "Distributed ledger technology, smart contracts, and cryptocurrency fundamentals.",
-    topics: ["Smart Contracts", "DeFi", "NFTs", "Enterprise Blockchain"]
+    icon: Database, 
+    name: "Data Science & Analytics",
+    description: "Comprehensive data analytics, visualization, and business intelligence training.",
+    topics: ["Data Analytics", "Visualization", "Statistics", "Big Data"]
+  },
+  { 
+    icon: Smartphone, 
+    name: "Mobile Computing & App Development",
+    description: "Native and cross-platform mobile development for iOS, Android, and progressive web apps.",
+    topics: ["iOS Development", "Android Development", "Flutter", "React Native"]
+  },
+  { 
+    icon: Cloud, 
+    name: "Cloud Computing & DevOps",
+    description: "Multi-cloud architecture, DevOps, and cloud-native application development.",
+    topics: ["AWS", "Azure", "GCP", "DevOps"]
+  },
+  { 
+    icon: Gamepad2, 
+    name: "Graphics & Gaming",
+    description: "Game development, 3D graphics, and interactive multimedia solutions.",
+    topics: ["Unity", "Unreal Engine", "3D Graphics", "Game Physics"]
   },
   { 
     icon: Cpu, 
     name: "Internet of Things (IoT)",
     description: "Connected devices, edge computing, and industrial IoT applications.",
     topics: ["Edge Computing", "Sensors", "Industrial IoT", "Smart Devices"]
+  },
+  { 
+    icon: Link2, 
+    name: "Blockchain Technology",
+    description: "Distributed ledger technology, smart contracts, and cryptocurrency fundamentals.",
+    topics: ["Smart Contracts", "DeFi", "NFTs", "Enterprise Blockchain"]
   },
 ];
 

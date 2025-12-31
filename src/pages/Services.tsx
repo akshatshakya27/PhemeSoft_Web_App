@@ -7,8 +7,10 @@ import { ScrollReveal } from "@/components/ScrollReveal";
 
 const services = [
   {
-    image: "/wp-content/uploads/2022/Picture1.png",
+    icon: "/wp-content/uploads/2022/Picture1.png",
+    image: "/wp-content/uploads/2022/img24.jpg",
     title: "Learning Management System (LMS)",
+    color: "from-primary to-accent",
     description: "A secure, scalable, and state-of-the-art Learning Management System (LMS) designed for seamless learning delivery, tracking, and workforce training management across organizations.",
     features: [
       "Intuitive user interface and learner experience",
@@ -20,8 +22,10 @@ const services = [
     benefits: "Centralize and streamline all your learning initiatives with powerful technology.",
   },
   {
-    image: "/wp-content/uploads/2022/Picture2.png",
+    icon: "/wp-content/uploads/2022/Picture2.png",
+    image: "/wp-content/uploads/2022/img20.jpg",
     title: "Curriculum & Content Development",
+    color: "from-violet to-primary",
     description: "We offer end-to-end curriculum design and digital content development services that align academic learning with industry requirements and organizational goals. Our solutions enhance learner engagement, knowledge retention, and workforce readiness through outcome-driven design and multimedia-rich content.",
     features: [
       "Industry needs analysis and skill gap assessment",
@@ -37,8 +41,10 @@ const services = [
     benefits: "Bridge the academia-industry gap with relevant, updated curriculum content.",
   },
   {
-    image: "/wp-content/uploads/2022/Picture3.png",
+    icon: "/wp-content/uploads/2022/Picture3.png",
+    image: "/wp-content/uploads/2022/img18.jpg",
     title: "Skill-Based Learning Programs",
+    color: "from-primary to-violet",
     description: "We design skill-based learning and workforce training programs that develop practical, industry-relevant skills to improve job performance and employability.",
     features: [
       "Customized learning paths aligned with specific job roles and skill requirements",
@@ -51,8 +57,10 @@ const services = [
     benefits: "Improve employee performance with targeted skill development programs.",
   },
   {
-    image: "/wp-content/uploads/2022/Picture4.png",
+    icon: "/wp-content/uploads/2022/Picture4.png",
+    image: "/wp-content/uploads/2022/img22.jpg",
     title: "Training & Workshops",
+    color: "from-accent to-primary",
     description: "We deliver expert-led training programs and interactive workshops that provide hands-on, practical learning experiences aligned with industry and workforce needs.",
     features: [
       "Expert-led sessions conducted by industry professionals",
@@ -102,11 +110,13 @@ const Services = () => {
                   <div className={`grid lg:grid-cols-2 gap-12 items-center ${index % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
                     <div className={index % 2 === 1 ? 'lg:order-2' : ''}>
                       <div className="flex items-center gap-4 mb-6">
-                        <img 
-                          src={service.image} 
-                          alt={service.title}
-                          className="w-16 h-16 object-contain flex-shrink-0"
-                        />
+                        <div className={`w-14 h-14 rounded-xl bg-gradient-to-br ${service.color} flex items-center justify-center flex-shrink-0`}>
+                          <img 
+                            src={service.icon} 
+                            alt={service.title}
+                            className="w-8 h-8 object-contain brightness-0 invert"
+                          />
+                        </div>
                         <h2 className="text-3xl font-heading font-bold text-foreground">
                           {service.title}
                         </h2>
@@ -130,11 +140,11 @@ const Services = () => {
                     </div>
                     <div className={`relative ${index % 2 === 1 ? 'lg:order-1' : ''}`}>
                       <div className="absolute -inset-4 gradient-primary rounded-3xl opacity-10 blur-2xl" />
-                      <div className="relative aspect-[4/3] rounded-3xl gradient-primary shadow-brand-lg flex items-center justify-center p-8">
+                      <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-brand-lg">
                         <img 
                           src={service.image} 
                           alt={service.title}
-                          className="w-full h-full object-contain opacity-80"
+                          className="w-full h-full object-cover"
                         />
                       </div>
                     </div>

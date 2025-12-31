@@ -7,7 +7,14 @@
 
 @layer base {
   .number-font {
+    font-family: 'DM Sans', system-ui, sans-serif !important;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Apply DM Sans to all numeric content */
+  .tabular-nums {
     font-family: 'DM Sans', system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
   }
 
   :root {
@@ -183,6 +190,10 @@
 }
 
 @layer utilities {
+  .number-font.gradient-text {
+    font-family: 'DM Sans', system-ui, sans-serif !important;
+  }
+
   .animate-float {
     animation: float 6s ease-in-out infinite;
   }

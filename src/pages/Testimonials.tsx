@@ -7,46 +7,60 @@ import { ScrollReveal } from "@/components/ScrollReveal";
 
 const testimonials = [
   {
-    quote: "Phemesoft transformed our workforce training approach. The customized LMS and expert-led workshops significantly improved our team's technical competencies. We saw a 40% improvement in productivity within the first year.",
-    author: "Rajesh Kumar",
-    role: "Head of Learning & Development",
-    company: "Fortune 500 Bank",
-    industry: "BFSI",
+    quote:
+      "I am pleased to share my experience as a Subject Matter Expert with Phemesoft over the past 2.5 years. It has been a rewarding journey marked by a collaborative and supportive work environment that fosters innovation and professional growth. The leadership is approachable and visionary, and the team's dedication to delivering quality solutions truly sets Phemesoft apart. I’m proud to be part of such a dynamic organization.",
+    author: "Mr. Sumit Shukla",
+    role: "Subject Matter Expert",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/sumit.jpg",
   },
   {
-    quote: "The skill-based programs delivered by Phemesoft helped us bridge the gap between academic knowledge and industry requirements. Our placement rates improved by 35% after implementing their curriculum.",
-    author: "Dr. Priya Sharma",
-    role: "Dean of Engineering",
-    company: "Leading Technical University",
-    industry: "Education",
+    quote:
+      "I’m pleased to share my experience working with Phemesoft as a cybersecurity trainer. Their exceptional support and advanced security solutions have greatly enriched my training programs. The team’s expertise, professionalism, and commitment to quality ensure a secure and updated learning environment. Their tailored approach consistently exceeds expectations. I highly recommend Phemesoft for innovative and reliable cybersecurity solutions and look forward to continued collaboration.",
+    author: "Mr. Mohsin",
+    role: "Cybersecurity Trainer",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/mohsin.jpg",
   },
   {
-    quote: "Their iLabs virtual platform revolutionized how we conduct practical training. It's safe, accessible, and incredibly effective. Our training costs reduced by 50% while quality improved.",
-    author: "Amit Patel",
-    role: "Chief Technology Officer",
-    company: "Healthcare Technology Company",
-    industry: "Healthcare",
+    quote:
+      "I have been associated with Phemesoft Software Pvt. Ltd. for over 4 years, and it has been an exceptional journey. The company offers a dynamic and supportive environment that encourages continuous learning and growth. The leadership is approachable, open to feedback, and fosters a culture of inclusivity and respect. Phemesoft’s professional approach positively impacts both employees and clients. It’s a fantastic place to grow personally and professionally.",
+    author: "Mr. Rangnath",
+    role: "Subject Matter Expert",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/rangnath.jpg",
   },
   {
-    quote: "Exceptional partnership! Phemesoft's curriculum development expertise aligned perfectly with our industry certification goals. Our employees are now globally certified and confident.",
-    author: "Sarah Johnson",
-    role: "Training Director",
-    company: "Global Manufacturing Corporation",
-    industry: "Manufacturing",
+    quote:
+      "I've been collaborating with Phemesoft for the past 4–5 years as a trainer, and it has been a truly rewarding experience. Their systematic approach and clear communication make every interaction smooth and efficient. The team is both friendly and professional, making it a pleasure to work with them. I look forward to continuing this positive association.",
+    author: "Mr. Ahmed",
+    role: "Trainer",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/ahmed.jpg",
   },
   {
-    quote: "The Knowbots LMS is intuitive and powerful. It has streamlined our entire learning ecosystem. The analytics dashboard gives us insights we never had before.",
-    author: "Michael Chen",
-    role: "VP of Human Resources",
-    company: "Multinational IT Services",
-    industry: "Technology",
+    quote:
+      "As a regular user of the IBM LMS platform, I find it very user-friendly and informative. The detailed content and references enhance the overall learning experience. However, some materials need updates after thorough review. One limitation is the lack of download or print options, which affects offline access. Overall, it's a powerful tool, and adding these features would further improve the experience.",
+    author: "Ms Meenakshi",
+    role: "University SPOC",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/meenakshi.jpg",
   },
   {
-    quote: "V-Connect helped our students gain real industry exposure. The mentorship program has been transformative for career readiness. Highly recommended!",
-    author: "Prof. Ananya Reddy",
-    role: "Placement Coordinator",
-    company: "National Institute of Technology",
-    industry: "Education",
+    quote:
+      "My experience with Phemesoft has been exceptional. Their services have significantly improved our workflow efficiency and productivity then I had improved my skills and in had gain more experience in my project happy to share my testimonial with Pheme software. – KARE Student.",
+    author: "Anand Ram J",
+    role: "KARE Student",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/anand.jpg",
+  },
+  {
+    quote:
+      "My experience with Phemesoft has been truly outstanding. Their solutions have greatly enhanced our project workflow, improving both efficiency and productivity. Through this collaboration, I have not only strengthened my technical and professional skills but also gained valuable hands-on experience. I’m happy to share my positive journey with Pheme Software and highly recommend their services to others. - GD GOENKA UNIVERSITY STUDENT.",
+    author: "Manish Tiwari",
+    role: "GD Goenka University Student",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/manish.jpg",
   },
 ];
 
@@ -118,12 +132,16 @@ const Testimonials = () => {
                 <ScrollReveal key={testimonial.author} delay={index * 100}>
                   <div className="h-full p-8 rounded-3xl bg-grey-light border border-border flex flex-col">
                     <Quote className="w-10 h-10 text-primary/20 mb-4" />
-                    <blockquote className="text-foreground leading-relaxed mb-6 flex-grow">
+                    <blockquote className="text-lg md:text-xl text-foreground font-normal leading-relaxed mb-6 flex-grow">
                       "{testimonial.quote}"
                     </blockquote>
                     <div className="flex items-center gap-4 pt-4 border-t border-border">
-                      <div className="w-12 h-12 rounded-full gradient-primary flex items-center justify-center text-primary-foreground font-heading font-bold">
-                        {testimonial.author.charAt(0)}
+                      <div className="w-14 h-14 rounded-full overflow-hidden bg-gradient-to-br from-primary to-accent flex items-center justify-center text-primary-foreground font-heading font-bold text-lg">
+                        {testimonial.photo ? (
+                          <img src={testimonial.photo} alt={testimonial.author} className="w-full h-full object-cover" />
+                        ) : (
+                          testimonial.author.charAt(0)
+                        )}
                       </div>
                       <div>
                         <div className="font-heading font-semibold text-foreground">{testimonial.author}</div>

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Youtube } from "lucide-react";
+import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Youtube, Instagram } from "lucide-react";
 import Aurora from "./Aurora";
 
 export const Footer = () => {
@@ -40,13 +40,20 @@ export const Footer = () => {
               Transforming workforce excellence through skill-based learning, technology innovation, and bridging academia with industry.
             </p>
             <div className="flex flex-wrap gap-2 sm:gap-3 lg:gap-4">
-              {[Linkedin, Twitter, Facebook, Youtube].map((Icon, i) => (
+              {[
+                { Icon: Linkedin, href: "https://www.linkedin.com/company/phemesoftware-pvt-ltd/" },
+                { Icon: Twitter, href: "#" },
+                { Icon: Facebook, href: "#" },
+                { Icon: Instagram, href: "https://www.instagram.com/phemesoft/?utm_source=ig_web_button_share_sheet" },
+              ].map((item, i) => (
                 <a
                   key={i}
-                  href="#"
+                  href={item.href}
                   className="w-7 h-7 sm:w-8 sm:h-8 lg:w-10 lg:h-10 rounded-lg bg-primary-foreground/10 flex items-center justify-center hover:bg-primary hover:scale-110 transition-all duration-300"
+                  target={item.href !== "#" ? "_blank" : undefined}
+                  rel={item.href !== "#" ? "noopener noreferrer" : undefined}
                 >
-                  <Icon className="w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5" />
+                  <item.Icon className="w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5" />
                 </a>
               ))}
             </div>
@@ -109,7 +116,7 @@ export const Footer = () => {
                 <Phone className="w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 text-primary mt-0.5 flex-shrink-0" />
                 <div>
                   <p className="text-[9px] sm:text-[10px] lg:text-sm text-primary-foreground/70">Phone</p>
-                  <a href="tel:080-41400440" className="text-[11px] sm:text-xs lg:text-sm hover:text-primary transition-colors">
+                  <a href="tel:080-41400440" className="text-[11px] sm:text-xs lg:text-sm hover:text-primary transition-colors number-font">
                     080-41400440
                   </a>
                 </div>
@@ -118,7 +125,7 @@ export const Footer = () => {
                 <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 text-primary mt-0.5 flex-shrink-0" />
                 <div>
                   <p className="text-[9px] sm:text-[10px] lg:text-sm text-primary-foreground/70">Location</p>
-                  <p className="text-[11px] sm:text-xs lg:text-sm">Bangalore, India</p>
+                  <p className="text-[11px] sm:text-xs lg:text-sm number-font">No. 577 first floor, 11th Main Rd, 5th Block, Jayanagar, Bengaluru, Karnataka 560041</p>
                 </div>
               </li>
             </ul>

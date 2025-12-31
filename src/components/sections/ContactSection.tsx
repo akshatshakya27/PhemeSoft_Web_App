@@ -20,7 +20,7 @@ export const ContactSection = () => {
     setIsLoading(true);
 
     try {
-      const response = await fetch("https://formspree.io/f/xvgzpdzq", {
+      const response = await fetch("https://formspree.io/f/xregyvgw", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -78,7 +78,7 @@ export const ContactSection = () => {
           </div>
         </ScrollReveal>
 
-        <div className="grid lg:grid-cols-5 gap-12">
+        <div className="grid lg:grid-cols-6 gap-12">
           {/* Contact Info */}
           <ScrollReveal className="lg:col-span-2">
             <div className="space-y-8">
@@ -95,19 +95,21 @@ export const ContactSection = () => {
                 {[
                   { icon: Mail, label: "Email", value: "info@phemesoft.com", href: "mailto:info@phemesoft.com" },
                   { icon: Phone, label: "Phone", value: "080-41400440", href: "tel:080-41400440" },
-                  { icon: MapPin, label: "Location", value: "Bangalore, India", href: "#" },
+                  { icon: MapPin, label: "Location", value: "No. 577 first floor, 11th Main Rd, 5th Block, Jayanagar, Bengaluru, Karnataka 560041", href: "https://maps.app.goo.gl/1ur1TqeF2pERSJ7a9" },
                 ].map((item) => (
                   <a
                     key={item.label}
                     href={item.href}
-                    className="flex items-center gap-4 group"
+                    className="flex items-start gap-4 group"
+                    target={item.label === "Location" ? "_blank" : undefined}
+                    rel={item.label === "Location" ? "noopener noreferrer" : undefined}
                   >
-                    <div className="w-12 h-12 rounded-xl bg-primary-foreground/10 flex items-center justify-center group-hover:bg-primary transition-colors">
+                    <div className="w-12 h-12 rounded-xl bg-primary-foreground/10 flex items-center justify-center group-hover:bg-primary transition-colors flex-shrink-0">
                       <item.icon className="w-5 h-5 text-primary group-hover:text-primary-foreground transition-colors" />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <div className="text-sm text-primary-foreground/60">{item.label}</div>
-                      <div className="text-primary-foreground font-medium group-hover:text-primary transition-colors">
+                      <div className={`text-primary-foreground font-medium group-hover:text-primary transition-colors break-words ${item.label === "Phone" || item.label === "Location" ? "number-font" : ""}`}>
                         {item.value}
                       </div>
                     </div>
@@ -116,14 +118,14 @@ export const ContactSection = () => {
               </div>
 
               {/* Map Container */}
-              <div className="mt-10 h-64 rounded-2xl overflow-hidden border border-primary-foreground/20">
+              <div className="mt-10 h-48 rounded-2xl overflow-hidden border border-primary-foreground/20">
                 <Map />
               </div>
             </div>
           </ScrollReveal>
 
           {/* Contact Form */}
-          <ScrollReveal delay={200} className="lg:col-span-3">
+          <ScrollReveal delay={200} className="lg:col-span-4">
             <form onSubmit={handleSubmit} className="p-8 md:p-10 pb-14 md:pb-20 rounded-3xl bg-background shadow-brand-lg">
               <div className="grid sm:grid-cols-2 gap-6 mb-6">
                 <div>
@@ -156,7 +158,7 @@ export const ContactSection = () => {
                   type="tel"
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  className="w-full px-4 py-3 rounded-xl border border-border bg-background focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all"
+                  className="w-full px-4 py-3 rounded-xl border border-border bg-background focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all number-font"
                   placeholder="+91 98765 43210"
                 />
               </div>

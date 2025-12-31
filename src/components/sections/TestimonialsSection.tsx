@@ -6,28 +6,36 @@ import { ScrollReveal } from "@/components/ScrollReveal";
 
 const testimonials = [
   {
-    quote: "Phemesoft transformed our workforce training approach. The customized LMS and expert-led workshops significantly improved our team's technical competencies.",
-    author: "Rajesh Kumar",
-    role: "Head of L&D",
-    company: "Fortune 500 Bank",
+    quote:
+      "I’m pleased to share my experience working with Phemesoft as a cybersecurity trainer. Their exceptional support and advanced security solutions have greatly enriched my training programs. The team’s expertise, professionalism, and commitment to quality ensure a secure and updated learning environment. Their tailored approach consistently exceeds expectations. I highly recommend Phemesoft for innovative and reliable cybersecurity solutions and look forward to continued collaboration.",
+    author: "Mr. Mohsin",
+    role: "Cybersecurity Trainer",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/mohsin.jpg",
   },
   {
-    quote: "The skill-based programs delivered by Phemesoft helped us bridge the gap between academic knowledge and industry requirements. Outstanding results!",
-    author: "Dr. Priya Sharma",
-    role: "Dean",
-    company: "Leading University",
+    quote:
+      "I have been associated with Phemesoft Software Pvt. Ltd. for over 4 years, and it has been an exceptional journey. The company offers a dynamic and supportive environment that encourages continuous learning and growth. The leadership is approachable, open to feedback, and fosters a culture of inclusivity and respect. Phemesoft’s professional approach positively impacts both employees and clients. It’s a fantastic place to grow personally and professionally.",
+    author: "Mr. Rangnath",
+    role: "Subject Matter Expert",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/rangnath.jpg",
   },
   {
-    quote: "Their iLabs virtual platform revolutionized how we conduct practical training. Safe, accessible, and incredibly effective.",
-    author: "Amit Patel",
-    role: "CTO",
-    company: "Healthcare Tech Company",
+    quote:
+      "As a regular user of the IBM LMS platform, I find it very user-friendly and informative. The detailed content and references enhance the overall learning experience. However, some materials need updates after thorough review. One limitation is the lack of download or print options, which affects offline access. Overall, it's a powerful tool, and adding these features would further improve the experience.",
+    author: "Ms Meenakshi",
+    role: "University SPOC",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/meenakshi.jpg",
   },
   {
-    quote: "Exceptional partnership! Phemesoft's curriculum development expertise aligned perfectly with our industry certification goals.",
-    author: "Sarah Johnson",
-    role: "Training Director",
-    company: "Global Manufacturing Corp",
+    quote:
+      "My experience with Phemesoft has been truly outstanding. Their solutions have greatly enhanced our project workflow, improving both efficiency and productivity. Through this collaboration, I have not only strengthened my technical and professional skills but also gained valuable hands-on experience. I’m happy to share my positive journey with Pheme Software and highly recommend their services to others. - GD GOENKA UNIVERSITY STUDENT.",
+    author: "Manish Tiwari",
+    role: "GD Goenka University Student",
+    company: "Phemesoft",
+    photo: "/wp-content/uploads/2022/Testimonial/manish.jpg",
   },
 ];
 
@@ -69,13 +77,17 @@ export const TestimonialsSection = () => {
               </div>
               
               <div className="relative pr-20">
-                <blockquote className="text-xl md:text-2xl text-foreground font-medium leading-relaxed mb-8">
+                <blockquote className="text-lg md:text-xl text-foreground font-normal leading-relaxed mb-8">
                   "{testimonials[activeIndex].quote}"
                 </blockquote>
                 
                 <div className="flex items-center gap-4">
-                  <div className="w-14 h-14 rounded-full gradient-primary flex items-center justify-center text-primary-foreground font-heading font-bold text-xl">
-                    {testimonials[activeIndex].author.charAt(0)}
+                  <div className="w-16 h-16 rounded-full overflow-hidden bg-gradient-to-br from-primary to-accent flex items-center justify-center text-primary-foreground font-heading font-bold text-xl">
+                    {testimonials[activeIndex].photo ? (
+                      <img src={testimonials[activeIndex].photo} alt={testimonials[activeIndex].author} className="w-full h-full object-cover" />
+                    ) : (
+                      testimonials[activeIndex].author.charAt(0)
+                    )}
                   </div>
                   <div>
                     <div className="font-heading font-semibold text-foreground">
