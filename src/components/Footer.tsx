@@ -154,7 +154,7 @@ export const Footer = () => {
               Privacy Policy
             </Link>
             <Link to="/terms" className="text-xs sm:text-sm text-primary-foreground/60 hover:text-primary-foreground transition-colors">
-              Terms of Service
+              Terms & Conditions
             </Link>
           </div>
           </div>
