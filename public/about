@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhemeSoft</title>
+    <script>
+      (function () {
+        window.location.replace("/?redirect=" + encodeURIComponent("/about"));
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
